@@ -1,0 +1,50 @@
+body {
+    background-color: #fff;
+    animation: planodefundo 5s ease forwards;
+}
+
+
+
+
+
+
+
+/* @keyframes planodefundo {
+    from {
+        background: radial-gradient(to right, #2c3e50);
+    }
+
+    to {
+        background: linear-gradient(to right, #2980b9);
+    }
+} */
+
+
+
+
+background: linear-gradient(
+    120deg,
+    #7928ca,
+    #ff0080,
+    #00d4ff,
+    #7928ca
+  );
+
+  background-size: 300% 300%;
+
+  animation: animarGradiente 6s ease infinite;
+}
+
+@keyframes animarGradiente {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

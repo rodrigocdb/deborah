@@ -1,0 +1,91 @@
+.letter_color {
+    color: black;
+    transition: 3s ease;
+    cursor: default;
+    margin-right: -0.15em;
+    padding: 0;
+    display: inline-block;
+    font-size: 12rem;
+}
+
+.color01 {
+    --cor: #ff0000;
+}
+
+.color02 {
+    --cor: #ff8400;
+}
+
+.color03 {
+    --cor: #fff700;
+}
+
+.color04 {
+    --cor: #2bff00;
+}
+
+.color05 {
+    --cor: #0062ff;
+}
+
+.color06 {
+    --cor: #5d00ff;
+}
+
+.color07 {
+    --cor: #9000ff;
+}
+
+.letter_color:hover {
+    color: var(--cor);
+    transition: color 0s;
+    text-shadow: 1px 1px 20px currentColor;
+}
+
+body {
+    /* background: linear-gradient(120deg, #020302, #2d282b, #4c4c4c, #000000); */
+    background: linear-gradient(120deg, #90a955, #4f772d, #31572c, #132a13);
+    font-family: "brush-up", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 6em;
+    background-size: 400% 400%;
+    animation: animaGradiente 6s ease infinite;
+}
+
+
+@keyframes animaGradiente {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.titulo {
+    animation: pulsar 5s infinite;
+}
